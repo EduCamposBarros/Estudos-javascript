@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Clock</title>
+    <link rel="icon" type="image/x-icon" href="./assets/img/favicon-16x16.png">
+    <link rel="stylesheet" href="./assets/styles.css">
+    <script src="https://kit.fontawesome.com/3da2f6f322.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+     <script src="./scripts/script.js" defer></script>
+</head>
+<body>
+    <div id="pomodoro">
+        <div id="clock">
+            <div id="timer">
+                <div id="title">Ready?</div>
+                <div id="countdown">
+                    <span id="minutes">30</span>
+                    <span id="seconds">00</span>
+                </div>
+                <div id="controls" class="reset">
+                    <div id="start"><i class="fas fa-play"></i></div>
+                    <div id="pause"><i class="fas fa-pause"></i></div>
+                    <div id="reset"><i class="fas fa-sync-alt"></i></div>
+                </div>
+            </div>
+        </div>
+        <div id="options">
+            <div id="session">
+                <i id="incrSession" class="fas fa-angle-double-up"></i>
+                <span class="option-title">Session</span>
+                <input type="number" id="sessionInput" value="30" max="60" min="5">
+                <i id="decrSession" class="fas fa-angle-double-down"></i>
+            </div>
+        <div id="break">
+            <i id="incrBreak" class="fas fa-angle-double-up"></i>
+            <span class="option-title">Break</span>
+            <input id="breakInput" type="number" value="5" max="10" min="1">
+            <i id="decrBreak" class="fas fa-angle-double-down"></i>
+        </div>
+        </div>
+    </div>
+
+    <div id="audio-selector">
+        <div id="forest" class="theme">Forest</div>
+        <div id="ocean" class="theme">Ocean</div>
+        <div id="rainy" class="theme">Rainy</div>
+        <div id="peace" class="theme">Peace</div>
+        <div id="lo-fi" class="selected theme">Lo-fi</div>
+    </div>
+    <audio loop src=""></audio>
+</body>
+</html>
